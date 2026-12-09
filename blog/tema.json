@@ -26,15 +26,13 @@
     "shadow": "none",
     "logo_icone": "/images/apple-touch-icon.png",
     "favicon": "/images/favicon.png",
-    "cta_rotulo": "Agendar conversa"
+    "cta_rotulo": "Conversar com a Alinhar"
   },
   "menu": [
     { "rotulo": "Início", "href": "/" },
-    { "rotulo": "Abordagem", "href": "/#abordagem" },
-    { "rotulo": "Como funciona", "href": "/#como-funciona" },
-    { "rotulo": "Sobre", "href": "/#sobre" },
-    { "rotulo": "Empresas", "href": "/#empresas" },
+    { "rotulo": "Terapia", "href": "/terapia/" },
+    { "rotulo": "Edinete", "href": "/edinete/" },
     { "rotulo": "Blog", "href": "/blog/" },
-    { "rotulo": "Contato", "href": "/#contato" }
+    { "rotulo": "Contato", "href": "/contato/" }
   ]
 }

@@ -1,208 +1,180 @@
-/* Alinhar · interações do site */
+/* Alinhar · interações (versão estática da estrutura enviada pelo cliente) */
 (function () {
   'use strict';
-  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var WHATS = '5587991253626';
+  var root = document.documentElement;
+  root.classList.remove('sem-js');
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  /* ano do rodapé */
-  var ano = document.getElementById('footer-year');
-  if (ano) ano.textContent = new Date().getFullYear();
+  /* ---------- Tela de entrada (uma vez por sessão, pode ser pulada) ---------- */
+  (function () {
+    if (root.dataset.intro === 'seen' || !document.querySelector('.intro')) return;
+    try { sessionStorage.setItem('alinhar-intro', '1'); } catch (e) {}
+    var eventos = ['pointerdown', 'keydown', 'wheel', 'touchmove'];
+    var timer;
+    function parar() { clearTimeout(timer); eventos.forEach(function (e) { window.removeEventListener(e, pular); }); }
+    function terminar() { root.dataset.intro = 'seen'; parar(); }
+    function pular() { root.dataset.intro = 'skip'; parar(); timer = setTimeout(terminar, 260); }
+    timer = setTimeout(terminar, 2700);
+    eventos.forEach(function (e) { window.addEventListener(e, pular, { passive: true }); });
+  })();
 
-  /* header reativo + barra de progresso */
-  var navbar = document.getElementById('navbar');
-  var barra = document.getElementById('progresso');
-  var tick = false;
-  function aoRolar() {
-    var y = window.scrollY;
-    if (navbar) navbar.classList.toggle('scrolled', y > 24);
-    if (barra) {
-      var h = document.documentElement.scrollHeight - window.innerHeight;
-      barra.style.transform = 'scaleX(' + (h > 0 ? Math.min(y / h, 1) : 0) + ')';
-    }
-    tick = false;
-  }
-  window.addEventListener('scroll', function () {
-    if (!tick) { tick = true; requestAnimationFrame(aoRolar); }
-  }, { passive: true });
-  aoRolar();
-
-  /* menu mobile (drawer) */
-  var toggle = document.getElementById('navToggle');
-  var menu = document.getElementById('mobileMenu');
-  var backdrop = document.getElementById('menuBackdrop');
-  var fechar = document.getElementById('mobileClose');
-  function abrirMenu() { menu.classList.add('open'); backdrop.classList.add('open'); toggle.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
-  function fecharMenu() { menu.classList.remove('open'); backdrop.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
-  if (toggle && menu) {
-    toggle.addEventListener('click', abrirMenu);
-    fechar.addEventListener('click', fecharMenu);
-    backdrop.addEventListener('click', fecharMenu);
-    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', fecharMenu); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('open')) fecharMenu(); });
+  /* ---------- Rolagem suave (Lenis) ---------- */
+  if (window.Lenis && !reduz.matches) {
+    window.__lenis = new window.Lenis({ autoRaf: true, lerp: 0.09 });
   }
 
-  /* HERO: os fios encontram o eixo; o ponteiro desalinha e eles voltam */
-  var hero = document.getElementById('hero');
-  if (hero) {
-    var fios = hero.querySelectorAll('.fio');
-    requestAnimationFrame(function () { setTimeout(function () { hero.classList.add('alinhado'); }, 350); });
-    if (!reduz && window.matchMedia('(pointer: fine)').matches) {
-      var volta;
-      hero.addEventListener('pointermove', function (e) {
-        var r = hero.getBoundingClientRect();
-        var px = (e.clientX - r.left) / r.width - 0.5;
-        var py = (e.clientY - r.top) / r.height - 0.5;
-        hero.classList.add('mexendo');
-        fios.forEach(function (f, i) {
-          var lado = i % 2 ? 1 : -1;
-          f.style.transform = 'translateY(' + (py * 26 * lado) + 'px) rotate(' + (px * 3.2 * lado) + 'deg)';
-        });
-        clearTimeout(volta);
-        volta = setTimeout(realinhar, 650);
-      });
-      hero.addEventListener('pointerleave', realinhar);
-    }
-    function realinhar() {
-      fios.forEach(function (f) { f.style.transform = ''; });
-      setTimeout(function () { hero.classList.remove('mexendo'); }, 900);
-    }
+  /* ---------- Reveal ao rolar ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduz.matches) {
+    var io = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('visivel'); });
   }
 
-  /* gatilhos de entrada: IntersectionObserver + checagem por posição no scroll
-     (reforço para rolagem muito rápida, quando o observer não chega a disparar) */
-  var pendentes = [];
-  function quandoVisivel(el, fn, limiar) {
-    if (!el) return;
-    if (reduz) { fn(); return; }
-    var item = { el: el, fn: fn, feito: false, fator: 1 - (limiar || 0.15) * 0.6 };
-    pendentes.push(item);
-    if ('IntersectionObserver' in window) {
-      var o = new IntersectionObserver(function (es) {
-        es.forEach(function (en) { if (en.isIntersecting) { disparar(item); o.disconnect(); } });
-      }, { threshold: limiar || 0.15, rootMargin: '0px 0px -8% 0px' });
-      o.observe(el);
-    }
-  }
-  function disparar(item) { if (!item.feito) { item.feito = true; item.fn(); } }
-  var ultimaChecagem = 0;
-  function checarPosicoes() {
-    var agora = Date.now();
-    if (agora - ultimaChecagem < 40) return;
-    ultimaChecagem = agora;
+  /* ---------- Frase revelada palavra por palavra, acompanhando a rolagem ---------- */
+  var frases = [];
+  document.querySelectorAll('[data-revela-texto]').forEach(function (el) {
+    var palavras = el.textContent.trim().split(/\s+/);
+    el.innerHTML = palavras.map(function (p, i) {
+      return '<span class="rt-w">' + p + (i < palavras.length - 1 ? ' ' : '') + '</span>';
+    }).join('');
+    frases.push({ el: el, w: el.querySelectorAll('.rt-w') });
+  });
+  function revelarFrases() {
     var vh = window.innerHeight;
-    for (var i = 0; i < pendentes.length; i++) {
-      var it = pendentes[i];
-      if (it.feito) continue;
-      var r = it.el.getBoundingClientRect();
-      if (r.top < vh * it.fator && r.bottom > 0) disparar(it);
-    }
+    frases.forEach(function (f) {
+      var r = f.el.getBoundingClientRect();
+      // 0 com o topo a 88% da tela; 1 com a base no meio da tela.
+      var p = reduz.matches ? 1 : Math.min(Math.max((0.88 * vh - r.top) / (0.38 * vh + r.height), 0), 1);
+      var n = f.w.length;
+      for (var i = 0; i < n; i++) {
+        var k = Math.min(Math.max((p - i / n) * n, 0), 1);
+        f.w[i].style.opacity = (0.16 + 0.84 * k).toFixed(3);
+      }
+    });
   }
-  window.addEventListener('scroll', checarPosicoes, { passive: true });
-  window.addEventListener('load', checarPosicoes);
 
-  /* reveal on-scroll com stagger */
-  document.querySelectorAll('.animate-on-scroll').forEach(function (el) {
-    quandoVisivel(el, function () { el.classList.add('visible'); }, 0.15);
+  /* ---------- Traço de pincel: espessura variável, pontas que somem ---------- */
+  function hexA(c, a) { return c + a; }
+  function pincel(ctx, cor, comp, vertical, at, meia) {
+    var fade = vertical ? ctx.createLinearGradient(0, 0, 0, comp) : ctx.createLinearGradient(0, 0, comp, 0);
+    fade.addColorStop(0, hexA(cor, '00')); fade.addColorStop(0.14, cor); fade.addColorStop(0.86, cor); fade.addColorStop(1, hexA(cor, '00'));
+    ctx.fillStyle = fade;
+    var CAMADAS = 5, PASSOS = 120;
+    function pt(ao, atr) { if (vertical) ctx.lineTo(atr, ao); else ctx.lineTo(ao, atr); }
+    for (var c = 0; c < CAMADAS; c++) {
+      var k = c / (CAMADAS - 1), abre = 1.18 - 0.36 * k;
+      ctx.globalAlpha = 0.22 + 0.6 * k;
+      ctx.beginPath();
+      for (var n = 0; n <= PASSOS; n++) { var u = n / PASSOS; pt(u * comp, at(u) - meia(u) * abre - 0.25); }
+      for (n = PASSOS; n >= 0; n--) { u = n / PASSOS; pt(u * comp, at(u) + meia(u) * abre + 0.25); }
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  /* Desenha só enquanto o canvas está visível; com movimento reduzido, desenha parado. */
+  function loopCanvas(canvas, desenha) {
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    var raf = 0, ultimo = 0, visivel = false, w = 0, h = 0;
+    function pinta(agora) {
+      var dt = ultimo ? Math.min((agora - ultimo) / 1000, 0.05) : 0.016;
+      ultimo = agora;
+      ctx.clearRect(0, 0, w, h);
+      desenha({ ctx: ctx, w: w, h: h, t: reduz.matches ? 0 : agora / 1000, dt: dt, reduzido: reduz.matches });
+    }
+    function loop(agora) { pinta(agora); raf = requestAnimationFrame(loop); }
+    function reinicia() {
+      cancelAnimationFrame(raf); ultimo = 0;
+      if (reduz.matches) pinta(performance.now());
+      else if (visivel) raf = requestAnimationFrame(loop);
+    }
+    function mede() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = canvas.clientWidth; h = canvas.clientHeight;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      pinta(performance.now());
+    }
+    if ('ResizeObserver' in window) new ResizeObserver(mede).observe(canvas); else { mede(); window.addEventListener('resize', mede); }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visivel = e[0].isIntersecting; reinicia(); }).observe(canvas);
+    else { visivel = true; reinicia(); }
+    if (reduz.addEventListener) reduz.addEventListener('change', reinicia);
+  }
+
+  function progressoPagina() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    return max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
+  }
+
+  /* ---------- Linhas do eixo: três tons de verde que começam soltas e chegam paralelas ao fim da página ---------- */
+  var eixo = document.querySelector('.axis-line');
+  if (eixo) {
+    var TONS = ['#1f4a47', '#6f8d7e', '#8aa597'], NAV = 72, suaveE = 0;
+    loopCanvas(eixo, function (f) {
+      var alvo = f.reduzido ? 1 : progressoPagina();
+      suaveE += (alvo - suaveE) * (f.reduzido ? 1 : 1 - Math.exp(-f.dt * 7));
+      var p = suaveE, w = f.w, h = f.h, ctx = f.ctx;
+      var solto = Math.pow(1 - Math.min(p / 0.92, 1), 1.3);
+      var margem = Math.max(24, (window.innerWidth - 1152) / 2);
+      var centro = w / 2 + (w - margem / 2 - w / 2) * (1 - solto);
+      var gap = Math.min(w * 0.22, 26, margem * 0.28 + 40 * solto);
+      var grosso = 1.5;
+      TONS.forEach(function (cor, i) {
+        var desl = i * 2.1, fase = p * 4 + f.t * 0.2, reta = centro + (i - 1) * gap;
+        pincel(ctx, cor, h, true,
+          function (u) { return reta + w * solto * (0.17 * Math.sin(u * (4.4 + i * 0.7) + fase + desl) + 0.05 * Math.sin(u * 9 - fase + desl)); },
+          function (u) { return grosso * (0.4 + 0.24 * Math.sin(u * 6.5 + desl * 1.7 - f.t * 0.3)); });
+      });
+      // Apaga o topo aos poucos, antes de as linhas tocarem o cabeçalho.
+      var veu = ctx.createLinearGradient(0, NAV + 4, 0, NAV + 160);
+      veu.addColorStop(0, 'rgba(0,0,0,1)'); veu.addColorStop(0.4, 'rgba(0,0,0,0.65)'); veu.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.fillStyle = veu; ctx.fillRect(0, 0, w, NAV + 160);
+      ctx.globalCompositeOperation = 'source-over';
+    });
+  }
+
+  /* ---------- Três linhas (pensar, sentir, agir) que se alinham com a rolagem ---------- */
+  var CORES = ['#1f4a47', '#6f8d7e', '#b8613b'];
+  var NO = [
+    { f1: 7.4, f2: 15.5, a1: 0.25, a2: 0.12 },
+    { f1: 9.8, f2: 5.1, a1: 0.22, a2: 0.15 },
+    { f1: 6.1, f2: 18.2, a1: 0.28, a2: 0.1 }
+  ];
+  document.querySelectorAll('.tres-linhas').forEach(function (cv) {
+    var suaveT = 0;
+    loopCanvas(cv, function (f) {
+      var vh = window.innerHeight, r = cv.getBoundingClientRect();
+      // 0 quando a base entra na tela; 1 quando o centro chega ao meio da tela.
+      var alvo = f.reduzido ? 1 : Math.min(Math.max((vh - r.bottom) / (vh / 2 - r.height / 2), 0), 1);
+      suaveT += (alvo - suaveT) * (f.reduzido ? 1 : 1 - Math.exp(-f.dt * 10));
+      var p = suaveT, solto = 1 - p * p * (3 - 2 * p);
+      var w = f.w, h = f.h, grosso = Math.min(Math.max(w / 220, 1.8), 3.4);
+      CORES.forEach(function (cor, i) {
+        var desl = i * 2.1, meio = h * (0.26 + i * 0.24), n = NO[i];
+        pincel(f.ctx, cor, w, false,
+          function (u) {
+            var enrolado = h * (0.5 + n.a1 * Math.sin(u * n.f1 + desl + f.t * 0.4) + n.a2 * Math.sin(u * n.f2 - desl - f.t * 0.3));
+            return meio + (enrolado - meio) * solto;
+          },
+          function (u) { return Math.pow(Math.sin(Math.PI * u), 0.45) * grosso * (0.46 + 0.3 * Math.sin(u * 8.5 + desl * 1.7 - f.t * 0.5)); });
+      });
+    });
   });
 
-  /* TCC: o triângulo pensar/sentir/agir se equilibra */
-  var ciclo = document.getElementById('ciclo');
-  var textos = {
-    pensar: ['Pensamentos', 'As interpretações automáticas que fazemos sobre nós, sobre os outros e sobre o futuro. Na TCC, aprendemos a percebê-las e a questioná-las com gentileza.'],
-    sentir: ['Emoções', 'O que sentimos a partir dessas interpretações, no corpo e na mente. Emoções não são inimigas: são sinais que ajudam a entender o que importa para você.'],
-    agir: ['Comportamentos', 'O que fazemos, ou deixamos de fazer, diante do que pensamos e sentimos. Pequenas mudanças de ação também transformam o ciclo inteiro.']
-  };
-  if (ciclo) {
-    var titulo = document.getElementById('cicloTitulo');
-    var texto = document.getElementById('cicloTexto');
-    var nos = ciclo.querySelectorAll('.ciclo__no');
-    nos.forEach(function (b) {
-      b.addEventListener('click', function () {
-        nos.forEach(function (n) { n.classList.remove('is-ativo'); n.setAttribute('aria-pressed', 'false'); });
-        b.classList.add('is-ativo'); b.setAttribute('aria-pressed', 'true');
-        var t = textos[b.getAttribute('data-ciclo')];
-        titulo.textContent = t[0]; texto.textContent = t[1];
-      });
-    });
-    var realinharBtn = document.getElementById('cicloRealinhar');
-    if (realinharBtn) realinharBtn.addEventListener('click', function () {
-      if (reduz) return;
-      ciclo.classList.remove('repete');
-      void ciclo.offsetWidth; /* reinicia a animação */
-      ciclo.classList.add('repete');
-    });
-  }
+  /* ---------- Atualização por rolagem ---------- */
+  var pend = false;
+  function aoRolar() { if (!pend) { pend = true; requestAnimationFrame(function () { pend = false; revelarFrases(); }); } }
+  window.addEventListener('scroll', aoRolar, { passive: true });
+  window.addEventListener('resize', aoRolar);
+  revelarFrases();
 
-  /* acordeões (diferenciais e FAQ) */
-  document.querySelectorAll('.acordeao').forEach(function (grupo) {
-    var botoes = grupo.querySelectorAll('.acordeao__botao');
-    botoes.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var aberto = b.getAttribute('aria-expanded') === 'true';
-        botoes.forEach(function (o) {
-          o.setAttribute('aria-expanded', 'false');
-          var p = document.getElementById(o.getAttribute('aria-controls'));
-          if (p) p.hidden = true;
-        });
-        if (!aberto) {
-          b.setAttribute('aria-expanded', 'true');
-          var painel = document.getElementById(b.getAttribute('aria-controls'));
-          if (painel) painel.hidden = false;
-        }
-      });
-    });
-  });
-
-  /* menu ativo conforme a seção */
-  var linksNav = document.querySelectorAll('.nav-links a[href^="#"], .mobile-menu__links a[href^="#"]');
-  var secoes = ['abordagem', 'como-funciona', 'sobre', 'empresas', 'contato'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
-  if ('IntersectionObserver' in window && secoes.length) {
-    var ativo = new IntersectionObserver(function (es) {
-      es.forEach(function (en) {
-        if (en.isIntersecting) {
-          linksNav.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    secoes.forEach(function (s) { ativo.observe(s); });
-  }
-
-  /* formulário: mensagem pronta para o WhatsApp */
-  var form = document.getElementById('formContato');
-  if (form) {
-    var cel = form.querySelector('#celular');
-    cel.addEventListener('input', function () {
-      var d = cel.value.replace(/\D/g, '').slice(0, 11);
-      var f = d;
-      if (d.length > 2) f = '(' + d.slice(0, 2) + ') ' + d.slice(2);
-      if (d.length > 7) f = '(' + d.slice(0, 2) + ') ' + d.slice(2, 7) + '-' + d.slice(7);
-      cel.value = f;
-    });
-    function erro(campo, msg) {
-      var box = campo.closest('.campo');
-      box.classList.toggle('erro', !!msg);
-      box.querySelector('.campo__erro').textContent = msg || '';
-      return !msg;
-    }
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var nome = form.nome, email = form.email, msg = form.mensagem, lgpd = form.lgpd;
-      var ok = true;
-      ok = erro(nome, nome.value.trim().length < 2 ? 'Informe seu nome.' : '') && ok;
-      ok = erro(email, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim()) ? '' : 'Informe um e-mail válido.') && ok;
-      ok = erro(cel, cel.value.replace(/\D/g, '').length < 10 ? 'Informe o celular com DDD.' : '') && ok;
-      ok = erro(msg, msg.value.trim().length < 3 ? 'Escreva uma mensagem.' : '') && ok;
-      ok = erro(lgpd, lgpd.checked ? '' : 'É preciso concordar com a Política de Privacidade.') && ok;
-      if (!ok) { var primeiro = form.querySelector('.campo.erro input, .campo.erro textarea'); if (primeiro) primeiro.focus(); return; }
-      var botao = document.getElementById('formBotao');
-      botao.classList.add('enviando'); botao.textContent = 'Abrindo o WhatsApp...';
-      var texto = 'Olá! Vim pelo site e gostaria de mais informações.\n\n' +
-        'Nome: ' + nome.value.trim() + '\n' +
-        'E-mail: ' + email.value.trim() + '\n' +
-        'Celular: ' + cel.value.trim() + '\n' +
-        'Mensagem: ' + msg.value.trim();
-      window.open('https://wa.me/' + WHATS + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
-      setTimeout(function () { botao.classList.remove('enviando'); botao.textContent = 'Enviar pelo WhatsApp'; }, 2200);
-    });
-  }
+  /* ---------- Ano no rodapé ---------- */
+  var ano = document.getElementById('ano');
+  if (ano) ano.textContent = new Date().getFullYear();
 })();

@@ -1,44 +1,43 @@
-# Alinhar · Centro de Saúde Psicológica e Organizacional
+# Alinhar · Saúde Psicológica
 
-> Clínica de psicologia em Arcoverde/PE, fundada pela psicóloga Edinete Costa (CRP 29521). Oferece psicoterapia para adultos, adolescentes e casais com Terapia Cognitivo-Comportamental e Terapia do Esquema, online e, em breve, presencial em Arcoverde, e psicologia organizacional para empresas.
+> Clínica de psicologia em Arcoverde/PE, fundada pela psicóloga Edinete Costa (CRP 29521). Psicoterapia para adultos, adolescentes e casais, com base na Terapia Cognitivo-Comportamental e na Terapia do Esquema.
 
 ## Site
 
-- [Início](https://centrosaudepsicologicaorganizaciona.vercel.app/): apresentação da Alinhar, temas de cuidado e agenda inicial de atendimento.
-- [Abordagem](https://centrosaudepsicologicaorganizaciona.vercel.app/#abordagem): como funcionam a TCC e a Terapia do Esquema.
-- [Como funciona](https://centrosaudepsicologicaorganizaciona.vercel.app/#como-funciona): as etapas do primeiro contato ao acompanhamento.
-- [Sobre](https://centrosaudepsicologicaorganizaciona.vercel.app/#sobre): a psicóloga Edinete Costa e a trajetória da clínica.
-- [Empresas](https://centrosaudepsicologicaorganizaciona.vercel.app/#empresas): psicologia organizacional, NR-01, clima, cultura e gestão de pessoas.
-- [Contato](https://centrosaudepsicologicaorganizaciona.vercel.app/#contato): formulário, WhatsApp, e-mail e endereço.
+- [Início](https://centrosaudepsicologicaorganizaciona.vercel.app/): o que pode tirar alguém do eixo, como a terapia começa e quem atende.
+- [Terapia](https://centrosaudepsicologicaorganizaciona.vercel.app/terapia/): temas que podem ser trabalhados, as duas abordagens, para quem é e as etapas do acompanhamento.
+- [Edinete](https://centrosaudepsicologicaorganizaciona.vercel.app/edinete/): a trajetória da psicóloga Edinete Costa, da empresa à clínica, e os princípios de cada sessão.
+- [Contato](https://centrosaudepsicologicaorganizaciona.vercel.app/contato/): WhatsApp, e-mail, Instagram, exemplos de primeira mensagem e perguntas frequentes.
+- [Política de privacidade](https://centrosaudepsicologicaorganizaciona.vercel.app/politica-de-privacidade.html)
 
-## Serviços
+## Temas
 
-- Psicoterapia individual para adultos: cuidado com ansiedade, depressão, luto, obesidade e desenvolvimento pessoal.
-- Psicoterapia para adolescentes: acompanhamento com participação dos responsáveis no início do processo.
-- Terapia de casal: espaço para as duas pessoas compreenderem os padrões da relação e melhorarem a comunicação.
-- Atendimento online: sessões por videochamada, com o mesmo sigilo do presencial.
-- Psicologia organizacional: apoio a empresas na gestão de riscos psicossociais da NR-01, no clima, na cultura e na gestão de pessoas.
+- Ansiedade
+- Depressão e desânimo
+- Luto
+- Comida e corpo (obesidade e relação com a alimentação)
+- Autoconhecimento
+- Vida a dois (terapia de casal)
 
 ## Perguntas frequentes
 
-- Como funciona a terapia online? As sessões acontecem por videochamada, com o mesmo cuidado e sigilo do presencial, em um lugar reservado.
-- Quando começa o atendimento presencial em Arcoverde? O espaço no bairro São Miguel está em fase final de preparação; até lá, os atendimentos são online.
-- Quais horários estão disponíveis? Neste início, a agenda está aberta aos sábados pela manhã, com poucas vagas.
-- Vocês atendem adolescentes? Sim, com autorização e participação dos responsáveis no início do processo.
-- Como funciona a terapia de casal? As sessões acontecem com as duas pessoas, com espaço para que cada uma seja ouvida.
-- Quanto tempo dura a terapia? Depende dos objetivos de cada pessoa; as metas são definidas em conjunto e revistas ao longo do processo.
-- Qual é o valor da sessão? Os valores são informados diretamente no primeiro contato, pelo WhatsApp.
-- O que eu falo na terapia fica em sigilo? Sim, o sigilo é um dever ético previsto no Código de Ética Profissional do Psicólogo.
-- A Alinhar atende empresas? Sim, com psicologia organizacional voltada a riscos psicossociais, clima, cultura e gestão de pessoas.
+- Preciso saber explicar o que sinto? Não. A primeira sessão serve para começarmos a entender juntos.
+- Qual é a diferença entre as duas abordagens? A TCC olha para pensamentos, emoções e comportamentos no presente; a Terapia do Esquema amplia o olhar para padrões que se formaram cedo e continuam se repetindo.
+- Vocês atendem adolescentes? Sim. Os responsáveis participam do início e autorizam o acompanhamento.
+- Como funciona a terapia de casal? As duas pessoas participam das sessões e têm espaço para serem ouvidas.
+- Quanto tempo dura a terapia? Depende dos objetivos e do ritmo de cada pessoa; as metas são revistas ao longo do processo.
+- O que eu disser fica em sigilo? Sim, conforme o Código de Ética Profissional do Psicólogo.
+- Qual é o valor da sessão? É informado quando a pessoa entra em contato.
 
 ## Blog
 
-- [Artigos](https://centrosaudepsicologicaorganizaciona.vercel.app/blog/): conteúdos sobre saúde emocional, relações e bem-estar no trabalho.
-- Lista de artigos atualizada em JSON: https://centrosaudepsicologicaorganizaciona.vercel.app/blog/feed.json
-- Sitemap com todos os artigos: https://centrosaudepsicologicaorganizaciona.vercel.app/sitemap.xml
+- [Artigos](https://centrosaudepsicologicaorganizaciona.vercel.app/blog/): conteúdos sobre saúde emocional e relações.
+- Lista de artigos em JSON: https://centrosaudepsicologicaorganizaciona.vercel.app/blog/feed.json
+- Sitemap: https://centrosaudepsicologicaorganizaciona.vercel.app/sitemap.xml
 
 ## Contato
 
 - WhatsApp: +55 87 99125-3626
 - E-mail: edinete@uol.com.br
-- Endereço: Rua Luís Alves de Carvalho, 175, São Miguel, Arcoverde/PE, CEP 56509-620 (espaço presencial em fase final de preparação)
+- Instagram: @edinete_pedromagela
+- Este canal não atende emergências: em crise, ligue 188 (CVV) ou 192 (SAMU).

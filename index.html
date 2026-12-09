@@ -1,754 +1,184 @@
 <!DOCTYPE html>
-<!-- Persona visual: D - Narrativo com Fluxo | Conceito autoral: "O eixo" (fios que se alinham) -->
-<html lang="pt-BR">
+<!-- Persona D (Narrativo com Fluxo), na estrutura de 4 páginas enviada pelo cliente em dez/2026 -->
+<html lang="pt-BR" class="sem-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Psicóloga em Arcoverde | Alinhar Saúde Psicológica</title>
-  <meta name="description" content="Psicoterapia para adultos, adolescentes e casais com TCC e Terapia do Esquema. Atendimento online e, em breve, presencial em Arcoverde/PE. Fale pelo WhatsApp.">
-  <meta name="theme-color" content="#1F4A47">
+  <title>Alinhar | Psicóloga em Arcoverde/PE</title>
+  <meta name="description" content="Psicoterapia para adultos, adolescentes e casais em Arcoverde/PE, com base na Terapia Cognitivo-Comportamental e na Terapia do Esquema.">
+  <meta name="theme-color" content="#F6F0E6">
   <link rel="canonical" href="https://centrosaudepsicologicaorganizaciona.vercel.app/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="Alinhar · Centro de Saúde Psicológica e Organizacional">
-  <meta property="og:title" content="Alinhar · Psicologia clínica e organizacional em Arcoverde">
-  <meta property="og:description" content="Um espaço acolhedor, ético e sigiloso para reencontrar o seu eixo. Psicoterapia com TCC e Terapia do Esquema, online e em Arcoverde/PE.">
+  <meta property="og:site_name" content="Alinhar">
+  <meta property="og:title" content="Alinhar | Psicóloga em Arcoverde/PE">
+  <meta property="og:description" content="Psicoterapia para adultos, adolescentes e casais em Arcoverde/PE, com base na Terapia Cognitivo-Comportamental e na Terapia do Esquema.">
   <meta property="og:url" content="https://centrosaudepsicologicaorganizaciona.vercel.app/">
-  <meta property="og:image" content="https://centrosaudepsicologicaorganizaciona.vercel.app/images/og-image.png">
+  <meta property="og:image" content="https://centrosaudepsicologicaorganizaciona.vercel.app/images/og-image.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Alinhar: para reencontrar o seu eixo, no seu ritmo. Psicologia em Arcoverde/PE.">
+  <meta property="og:image:alt" content="Alinhar: às vezes, a vida sai do eixo. Psicoterapia em Arcoverde/PE.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Alinhar · Psicologia clínica e organizacional em Arcoverde">
-  <meta name="twitter:description" content="Um espaço acolhedor, ético e sigiloso para reencontrar o seu eixo. Psicoterapia com TCC e Terapia do Esquema, online e em Arcoverde/PE.">
-  <meta name="twitter:image" content="https://centrosaudepsicologicaorganizaciona.vercel.app/images/og-image.png">
+  <meta name="twitter:title" content="Alinhar | Psicóloga em Arcoverde/PE">
+  <meta name="twitter:description" content="Psicoterapia para adultos, adolescentes e casais em Arcoverde/PE, com base na Terapia Cognitivo-Comportamental e na Terapia do Esquema.">
+  <meta name="twitter:image" content="https://centrosaudepsicologicaorganizaciona.vercel.app/images/og-image.png?v=2">
 
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="/images/icone.svg">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <script>try{if(sessionStorage.getItem('alinhar-intro')==='1'||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.dataset.intro='seen'}catch(e){}</script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "Alinhar · Centro de Saúde Psicológica e Organizacional",
-    "legalName": "Centro de Saúde Psicológica e Organizacional Ltda",
-    "url": "https://centrosaudepsicologicaorganizaciona.vercel.app/",
-    "image": "https://centrosaudepsicologicaorganizaciona.vercel.app/images/og-image.png",
-    "logo": "https://centrosaudepsicologicaorganizaciona.vercel.app/images/apple-touch-icon.png",
-    "description": "Psicoterapia para adultos, adolescentes e casais com Terapia Cognitivo-Comportamental e Terapia do Esquema, e psicologia organizacional para empresas, em Arcoverde/PE e online.",
-    "telephone": "+55-87-99125-3626",
-    "email": "edinete@uol.com.br",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Rua Luís Alves de Carvalho, 175, São Miguel",
-      "addressLocality": "Arcoverde",
-      "addressRegion": "PE",
-      "postalCode": "56509-620",
-      "addressCountry": "BR"
-    },
-    "areaServed": ["Arcoverde", "Pernambuco", "Brasil"],
-    "knowsAbout": ["Psicoterapia", "Terapia Cognitivo-Comportamental", "Terapia do Esquema", "Ansiedade", "Depressão", "Luto", "Terapia de casal", "Psicologia organizacional", "NR-01"],
-    "founder": {
-      "@type": "Person",
-      "name": "Edinete Costa",
-      "jobTitle": "Psicóloga clínica e organizacional",
-      "identifier": "CRP 29521"
-    },
-    "sameAs": ["https://www.instagram.com/edinete_pedromagela/"]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type": "Question", "name": "Como funciona a terapia online?", "acceptedAnswer": {"@type": "Answer", "text": "As sessões acontecem por videochamada, com o mesmo cuidado e o mesmo sigilo do atendimento presencial. Basta uma conexão estável e um lugar reservado, onde você possa falar à vontade."}},
-      {"@type": "Question", "name": "Quando começa o atendimento presencial em Arcoverde?", "acceptedAnswer": {"@type": "Answer", "text": "O espaço da Alinhar, no bairro São Miguel, está em fase final de preparação. Enquanto isso, os atendimentos acontecem online. A abertura do presencial será avisada aqui no site e pelo WhatsApp."}},
-      {"@type": "Question", "name": "Quais horários estão disponíveis?", "acceptedAnswer": {"@type": "Answer", "text": "Neste início, a agenda está aberta aos sábados pela manhã, com poucas vagas. Novos horários serão abertos ao longo dos próximos meses."}},
-      {"@type": "Question", "name": "Vocês atendem adolescentes?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. No atendimento de adolescentes, os responsáveis participam do início do processo e autorizam o acompanhamento. O conteúdo das sessões é protegido pelo sigilo profissional, dentro dos limites previstos no Código de Ética."}},
-      {"@type": "Question", "name": "Como funciona a terapia de casal?", "acceptedAnswer": {"@type": "Answer", "text": "As sessões acontecem com as duas pessoas, com espaço para que cada uma seja ouvida. O trabalho busca compreender os padrões da relação e construir formas mais saudáveis de comunicação e de lidar com os conflitos."}},
-      {"@type": "Question", "name": "Quanto tempo dura a terapia?", "acceptedAnswer": {"@type": "Answer", "text": "Depende dos objetivos e do ritmo de cada pessoa. Na TCC, as metas são definidas em conjunto e revistas ao longo do processo, e a frequência das sessões é combinada desde o início."}},
-      {"@type": "Question", "name": "Qual é o valor da sessão?", "acceptedAnswer": {"@type": "Answer", "text": "Os valores são informados diretamente no primeiro contato, pelo WhatsApp."}},
-      {"@type": "Question", "name": "O que eu falo na terapia fica em sigilo?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O sigilo é um dever ético da psicóloga, previsto no Código de Ética Profissional do Psicólogo. As únicas exceções são as situações de risco descritas no próprio Código."}},
-      {"@type": "Question", "name": "A Alinhar atende empresas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A frente organizacional apoia empresas na gestão de riscos psicossociais prevista na NR-01, no clima, na cultura e na gestão de pessoas. O primeiro passo é uma conversa para entender a realidade da empresa."}}
-    ]
-  }
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Alinhar Saúde Psicológica","legalName":"Alinhar · Centro de Saúde Psicológica e Organizacional Ltda","url":"https://centrosaudepsicologicaorganizaciona.vercel.app/","image":"https://centrosaudepsicologicaorganizaciona.vercel.app/images/og-image.png","telephone":"+5587991253626","email":"edinete@uol.com.br","address":{"@type":"PostalAddress","addressLocality":"Arcoverde","addressRegion":"PE","addressCountry":"BR"},"founder":{"@type":"Person","name":"Edinete Costa","jobTitle":"Psicóloga","identifier":"CRP 29521"},"knowsAbout":["Psicoterapia","Terapia Cognitivo-Comportamental","Terapia do Esquema","Ansiedade","Depressão","Luto","Terapia de casal"],"sameAs":["https://www.instagram.com/edinete_pedromagela/"]}
   </script>
 </head>
-<body id="topo">
+<body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <div class="progresso" aria-hidden="true"><span id="progresso"></span></div>
 
-  <header class="navbar" id="navbar">
-    <div class="navbar__inner wrap">
-      <a class="marca navbar__logo" href="#topo" aria-label="Alinhar, Centro de Saúde Psicológica e Organizacional, voltar ao início">
-        <span class="marca__nome">al<span class="marca__i">ı<span class="marca__ponto"></span></span>nhar</span>
-        <span class="marca__sub">saúde psicológica e organizacional</span>
-      </a>
-      <nav class="navbar__nav" aria-label="Menu principal">
-        <ul class="nav-links">
-          <li><a href="#topo">Início</a></li>
-          <li><a href="#abordagem">Abordagem</a></li>
-          <li><a href="#como-funciona">Como funciona</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#empresas">Empresas</a></li>
-          <li><a href="/blog/">Blog</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-bg"></div>
+    <div class="intro-logo"><span class="wm-letter wm-l" style="--d:2">a</span><span class="wm-letter wm-l" style="--d:1">l</span><span class="wm-i"><span class="wm-stem">ı</span><span class="wm-dot"></span></span><span class="wm-letter wm-r" style="--d:1">n</span><span class="wm-letter wm-r" style="--d:2">h</span><span class="wm-letter wm-r" style="--d:3">a</span><span class="wm-letter wm-r" style="--d:4">r</span></div>
+  </div>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="header__logo" href="/"><span class="sr-only">Alinhar, saúde psicológica</span><span class="wm" aria-hidden="true"><span class="wm-letter wm-l" style="--d:2">a</span><span class="wm-letter wm-l" style="--d:1">l</span><span class="wm-i"><span class="wm-stem">ı</span><span class="wm-dot"></span></span><span class="wm-letter wm-r" style="--d:1">n</span><span class="wm-letter wm-r" style="--d:2">h</span><span class="wm-letter wm-r" style="--d:3">a</span><span class="wm-letter wm-r" style="--d:4">r</span></span></a>
+      <nav class="header__nav" aria-label="Principal">
+          <a href="/terapia/">Terapia</a>
+          <a href="/edinete/">Edinete</a>
+          <a href="/blog/">Blog</a>
+          <a href="/contato/">Contato</a>
       </nav>
-      <a class="btn btn-primario navbar__cta" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar conversa</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
     </div>
   </header>
 
-  <div class="menu-backdrop" id="menuBackdrop"></div>
-  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
-    <div class="mobile-menu__head">
-      <a class="marca marca--compacta" href="#topo" aria-label="Alinhar, início">
-        <span class="marca__nome">al<span class="marca__i">ı<span class="marca__ponto"></span></span>nhar</span>
-      </a>
-      <button class="mobile-close" id="mobileClose" aria-label="Fechar menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      </button>
-    </div>
-    <ul class="mobile-menu__links">
-      <li><a href="#topo">Início</a></li>
-      <li><a href="#abordagem">Abordagem</a></li>
-      <li><a href="#como-funciona">Como funciona</a></li>
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#empresas">Empresas</a></li>
-      <li><a href="/blog/">Blog</a></li>
-      <li><a href="#contato">Contato</a></li>
-    </ul>
-    <a class="btn btn-primario mobile-menu__cta" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar conversa</a>
-  </nav>
+  <canvas class="axis-line" aria-hidden="true"></canvas>
 
-  <main id="conteudo">
+  <main id="conteudo" tabindex="-1">
 
-    <!-- HERO: fios desalinhados que encontram o eixo -->
-    <section class="hero" id="hero" aria-labelledby="hero-titulo">
-      <div class="hero__fundo" aria-hidden="true">
-        <div class="hero__glow hero__glow--a decor-drift"></div>
-        <div class="hero__glow hero__glow--b decor-drift"></div>
-        <svg class="hero__fios" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="gFio" gradientUnits="userSpaceOnUse" x1="0" x2="1200" y1="0" y2="0">
-              <stop offset="0" stop-color="#1F4A47" stop-opacity="0"/>
-              <stop offset=".22" stop-color="#1F4A47" stop-opacity=".6"/>
-              <stop offset=".78" stop-color="#1F4A47" stop-opacity=".6"/>
-              <stop offset="1" stop-color="#1F4A47" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="gFioSalvia" gradientUnits="userSpaceOnUse" x1="0" x2="1200" y1="0" y2="0">
-              <stop offset="0" stop-color="#7E9A8B" stop-opacity="0"/>
-              <stop offset=".25" stop-color="#7E9A8B" stop-opacity=".7"/>
-              <stop offset=".75" stop-color="#7E9A8B" stop-opacity=".7"/>
-              <stop offset="1" stop-color="#7E9A8B" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="gFioTerra" gradientUnits="userSpaceOnUse" x1="0" x2="1200" y1="0" y2="0">
-              <stop offset="0" stop-color="#6F8D7E" stop-opacity="0"/>
-              <stop offset=".3" stop-color="#6F8D7E" stop-opacity=".95"/>
-              <stop offset=".7" stop-color="#6F8D7E" stop-opacity=".95"/>
-              <stop offset="1" stop-color="#6F8D7E" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <g class="fio" style="--r:-9deg;--y:-70px;--d:0ms"><line x1="0" y1="150" x2="1200" y2="150" stroke="url(#gFioSalvia)" stroke-width="1.2" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio" style="--r:6deg;--y:40px;--d:60ms"><line x1="0" y1="175" x2="1200" y2="175" stroke="url(#gFio)" stroke-width="1" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio" style="--r:-4deg;--y:-30px;--d:120ms"><line x1="0" y1="200" x2="1200" y2="200" stroke="url(#gFioSalvia)" stroke-width="1.2" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio" style="--r:11deg;--y:55px;--d:180ms"><line x1="0" y1="225" x2="1200" y2="225" stroke="url(#gFio)" stroke-width="1" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio fio--terra" style="--r:-7deg;--y:-12px;--d:240ms"><line x1="0" y1="250" x2="1200" y2="250" stroke="url(#gFioTerra)" stroke-width="2" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio" style="--r:5deg;--y:62px;--d:300ms"><line x1="0" y1="275" x2="1200" y2="275" stroke="url(#gFio)" stroke-width="1" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio" style="--r:-12deg;--y:-48px;--d:360ms"><line x1="0" y1="300" x2="1200" y2="300" stroke="url(#gFioSalvia)" stroke-width="1.2" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio" style="--r:8deg;--y:30px;--d:420ms"><line x1="0" y1="325" x2="1200" y2="325" stroke="url(#gFio)" stroke-width="1" vector-effect="non-scaling-stroke"/></g>
-          <g class="fio" style="--r:-5deg;--y:-60px;--d:480ms"><line x1="0" y1="350" x2="1200" y2="350" stroke="url(#gFioSalvia)" stroke-width="1.2" vector-effect="non-scaling-stroke"/></g>
-        </svg>
-        <span class="hero__ponto"></span>
-        <svg class="grao" aria-hidden="true"><filter id="grao"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0.12  0 0 0 0 0.17  0 0 0 0 0.16  0 0 0 .55 0"/></filter><rect width="100%" height="100%" filter="url(#grao)"/></svg>
-      </div>
-
-      <div class="hero__conteudo wrap">
-        <p class="eyebrow hero__in" style="--h:0">Psicologia em Arcoverde/PE</p>
-        <h1 class="hero__titulo hero__in" id="hero-titulo" style="--h:1">Para reencontrar o seu eixo, <em>no seu ritmo.</em></h1>
-        <p class="hero__sub hero__in" style="--h:2">Psicoterapia para adultos, adolescentes e casais com base na Terapia Cognitivo-Comportamental e na Terapia do Esquema. Um espaço acolhedor, ético e sigiloso, online agora e presencial em Arcoverde em breve.</p>
-        <div class="hero__acoes hero__in" style="--h:3">
-          <a class="btn btn-primario" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-            Agendar uma conversa
-          </a>
-          <a class="btn btn-linha" href="#como-funciona">Entender como funciona</a>
-        </div>
-        <p class="hero__selo hero__in" style="--h:4"><span class="hero__selo-ponto" aria-hidden="true"></span>Agenda inicial aberta: sábados pela manhã, atendimento online</p>
-      </div>
-
-      <a class="hero__rolar" href="#temas" aria-label="Rolar para o conteúdo">
-        <span class="hero__rolar-linha" aria-hidden="true"></span>
-      </a>
-    </section>
-
-    <!-- TEMAS: fios que se endireitam -->
-    <section class="secao temas" id="temas" aria-labelledby="temas-titulo">
-      <div class="wrap">
-        <div class="cabecalho-secao animate-on-scroll">
-          <p class="eyebrow">Quando algo sai do eixo</p>
-          <h2 class="titulo-secao" id="temas-titulo">Nem sempre dá para saber o que está pesando. Dá para começar a entender.</h2>
-          <p class="intro-secao">Algumas situações tiram a vida do lugar aos poucos, outras de uma vez. A terapia é um espaço para olhar para elas com calma, sem julgamento e com método.</p>
-        </div>
-
-        <ul class="temas__lista">
-          <li class="tema animate-on-scroll" style="--i:0">
-            <span class="tema__fio" aria-hidden="true"><span></span></span>
-            <div>
-              <h3>Ansiedade</h3>
-              <p>Preocupação que não desliga, tensão no corpo, medo do que ainda nem aconteceu. Entender o ciclo da ansiedade é o primeiro passo para responder a ele de outro jeito.</p>
-            </div>
-          </li>
-          <li class="tema animate-on-scroll" style="--i:1">
-            <span class="tema__fio" aria-hidden="true"><span></span></span>
-            <div>
-              <h3>Depressão e desânimo</h3>
-              <p>Quando a energia some, o prazer diminui e tudo parece mais difícil do que deveria. O cuidado começa por reconhecer o que está acontecendo e não atravessar isso sozinho.</p>
-            </div>
-          </li>
-          <li class="tema animate-on-scroll" style="--i:2">
-            <span class="tema__fio" aria-hidden="true"><span></span></span>
-            <div>
-              <h3>Luto</h3>
-              <p>Perdas pedem tempo e espaço. A terapia acolhe a dor da ausência e ajuda a encontrar um lugar possível para a saudade dentro da vida que continua.</p>
-            </div>
-          </li>
-          <li class="tema animate-on-scroll" style="--i:3">
-            <span class="tema__fio" aria-hidden="true"><span></span></span>
-            <div>
-              <h3>Obesidade e relação com a comida</h3>
-              <p>Um olhar cuidadoso, sem culpa, para as emoções, hábitos e crenças que atravessam a relação com o corpo e com a alimentação.</p>
-            </div>
-          </li>
-          <li class="tema animate-on-scroll" style="--i:4">
-            <span class="tema__fio" aria-hidden="true"><span></span></span>
-            <div>
-              <h3>Desenvolvimento pessoal</h3>
-              <p>Para quem quer se conhecer melhor, rever padrões que se repetem, tomar decisões com mais clareza e viver de forma mais coerente com o que valoriza.</p>
-            </div>
-          </li>
-          <li class="tema animate-on-scroll" style="--i:5">
-            <span class="tema__fio" aria-hidden="true"><span></span></span>
-            <div>
-              <h3>Vida a dois</h3>
-              <p>Conflitos que se repetem, distância, dificuldade de conversar. Na terapia de casal, as duas pessoas encontram espaço para serem ouvidas e para reorganizar a relação.</p>
-            </div>
-          </li>
-        </ul>
+    <section class="wrap z hero">
+      <h1 class="title-xl">Às vezes, a vida sai do <span class="it">eixo.</span></h1>
+      <p class="lead suave hero__sup">Psicoterapia para adultos, adolescentes e casais em Arcoverde/PE. Um espaço de escuta para entender o que mudou e o que fazer a partir daí.</p>
+      <div class="hero__acoes">
+        <a class="button" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">Conversar com a Alinhar<span class="sr-only"> pelo WhatsApp (abre em nova aba)</span></a>
+        <span class="hero__rolar" aria-hidden="true">Role para continuar</span>
       </div>
     </section>
 
-    <div class="no" aria-hidden="true"><span></span></div>
-
-    <!-- ABORDAGEM: triângulo da TCC que se equilibra -->
-    <section class="secao abordagem" id="abordagem" aria-labelledby="abordagem-titulo">
-      <div class="wrap abordagem__grid">
-        <div class="abordagem__texto">
-          <div class="cabecalho-secao animate-on-scroll">
-            <p class="eyebrow">Abordagem</p>
-            <h2 class="titulo-secao" id="abordagem-titulo">Pensar, sentir e agir: quando um se move, os outros acompanham.</h2>
-          </div>
-          <div class="abordagem__bloco animate-on-scroll" style="--i:1">
-            <h3>Terapia Cognitivo-Comportamental</h3>
-            <p>A TCC parte de uma ideia simples e muito estudada: o modo como interpretamos o que acontece influencia o que sentimos e o que fazemos. Na terapia, identificamos juntos esses padrões, testamos formas mais flexíveis de pensar e praticamos novas respostas, com objetivos claros e acompanhamento do caminho.</p>
-          </div>
-          <div class="abordagem__bloco animate-on-scroll" style="--i:2">
-            <h3>Terapia do Esquema</h3>
-            <p>A Terapia do Esquema amplia esse olhar para padrões emocionais que se formaram cedo e continuam se repetindo nas relações e nas escolhas. Compreender de onde eles vêm ajuda a cuidar das próprias necessidades de um jeito mais saudável e mais gentil.</p>
-          </div>
-          <p class="abordagem__nota animate-on-scroll" style="--i:3">Duas abordagens com base em evidências científicas, aplicadas com escuta e respeito à história de cada pessoa.</p>
-        </div>
-
-        <div class="ciclo animate-on-scroll" style="--i:1">
-          <div class="ciclo__figura" id="ciclo">
-            <svg class="ciclo__linhas" viewBox="0 0 400 360" aria-hidden="true">
-              <path class="ciclo__aresta" d="M200 58 L62 296"/>
-              <path class="ciclo__aresta" d="M62 296 L338 296"/>
-              <path class="ciclo__aresta" d="M338 296 L200 58"/>
-              <circle class="ciclo__centro" cx="200" cy="216" r="44"/>
-            </svg>
-            <span class="ciclo__voce" aria-hidden="true">você</span>
-            <button class="ciclo__no ciclo__no--topo is-ativo" type="button" data-ciclo="pensar" aria-pressed="true">Pensamentos</button>
-            <button class="ciclo__no ciclo__no--esq" type="button" data-ciclo="sentir" aria-pressed="false">Emoções</button>
-            <button class="ciclo__no ciclo__no--dir" type="button" data-ciclo="agir" aria-pressed="false">Comportamentos</button>
-          </div>
-          <div class="ciclo__painel" aria-live="polite">
-            <p class="ciclo__painel-titulo" id="cicloTitulo">Pensamentos</p>
-            <p class="ciclo__painel-texto" id="cicloTexto">As interpretações automáticas que fazemos sobre nós, sobre os outros e sobre o futuro. Na TCC, aprendemos a percebê-las e a questioná-las com gentileza.</p>
-          </div>
-          <button class="ciclo__realinhar" type="button" id="cicloRealinhar">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg>
-            Ver o ciclo se reorganizar
-          </button>
-        </div>
+    <section class="wrap z reconhece">
+      <div>
+        <h2 class="title-xl" data-revela-texto>Nem sempre dá para dizer o que pesa. Mas dá para sentir.</h2>
+        <p class="lead suave reveal">O sono piora, a paciência encurta, estar com as pessoas cansa. Você continua dando conta dos dias, mas alguma coisa já não está no lugar.</p>
       </div>
     </section>
 
-    <div class="no" aria-hidden="true"><span></span></div>
-
-    <!-- COMO FUNCIONA: fluxograma -->
-    <section class="secao fluxo" id="como-funciona" aria-labelledby="fluxo-titulo">
-      <div class="wrap">
-        <div class="cabecalho-secao centro animate-on-scroll">
-          <p class="eyebrow">Como funciona</p>
-          <h2 class="titulo-secao" id="fluxo-titulo">Um caminho claro, construído junto.</h2>
-          <p class="intro-secao">Da primeira mensagem às sessões regulares, cada etapa é combinada com você.</p>
+    <section class="bg-salvia">
+      <div class="wrap scene axis-safe z lista-fixa">
+        <div class="sticky-col">
+          <h2 class="title-lg">O que tira você do lugar?</h2>
+          <p class="suave lista-fixa__intro">Estas são algumas das questões que podem trazer alguém à terapia. Você não precisa se reconhecer em uma só, nem ter um nome para o que sente.</p>
         </div>
-
-        <div class="fluxo__passos" id="fluxoPassos">
-          <div class="fluxo__linha animate-on-scroll" aria-hidden="true"><span></span></div>
-          <ol class="fluxo__lista">
-          <li class="passo animate-on-scroll" style="--i:0">
-            <span class="passo__no">1</span>
-            <h3>Primeiro contato</h3>
-            <p>Você chama no WhatsApp, tira suas dúvidas e combinamos o melhor horário disponível.</p>
-          </li>
-          <li class="passo animate-on-scroll" style="--i:1">
-            <span class="passo__no">2</span>
-            <h3>Primeira sessão</h3>
-            <p>Um encontro de escuta para entender o que trouxe você até aqui e o que você espera da terapia.</p>
-          </li>
-          <li class="passo animate-on-scroll" style="--i:2">
-            <span class="passo__no">3</span>
-            <h3>Plano de cuidado</h3>
-            <p>Definimos juntos os objetivos, a frequência e o formato dos encontros, online ou presencial.</p>
-          </li>
-          <li class="passo animate-on-scroll" style="--i:3">
-            <span class="passo__no">4</span>
-            <h3>Acompanhamento</h3>
-            <p>Sessões regulares, com pausas para olhar o caminho percorrido e ajustar o que for preciso.</p>
-          </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <div class="no" aria-hidden="true"><span></span></div>
-
-    <!-- SOBRE: medalhão + marcos -->
-    <section class="secao sobre" id="sobre" aria-labelledby="sobre-titulo">
-      <div class="wrap sobre__grid">
-        <aside class="sobre__perfil animate-on-scroll">
-          <div class="medalhao">
-            <svg class="medalhao__orbita" viewBox="0 0 260 260" aria-hidden="true">
-              <circle cx="130" cy="130" r="124" fill="none" stroke="currentColor" stroke-width="1"/>
-              <circle class="medalhao__satelite" cx="130" cy="6" r="5"/>
-            </svg>
-            <img src="images/foto-profissional.jpg" alt="Retrato de Edinete Costa, psicóloga e fundadora da Alinhar" width="432" height="432" decoding="async">
-          </div>
-          <p class="sobre__nome">Edinete Costa</p>
-          <p class="sobre__registro">Psicóloga · CRP 29521</p>
-          <p class="sobre__papel">Fundadora da Alinhar</p>
-        </aside>
-
-        <div class="sobre__texto">
-          <div class="cabecalho-secao animate-on-scroll">
-            <p class="eyebrow">Quem cuida</p>
-            <h2 class="titulo-secao" id="sobre-titulo">Uma clínica que nasce do cuidado com pessoas, dentro e fora do trabalho.</h2>
-          </div>
-          <p class="animate-on-scroll" style="--i:1">A Alinhar foi pensada para unir duas coisas que nem sempre andam juntas: o rigor de abordagens com base científica e o calor de um atendimento sem pressa. Cada detalhe, do ambiente à forma de conduzir as sessões, existe para que falar sobre o que dói se torne possível, com confiança e reserva.</p>
-          <p class="animate-on-scroll" style="--i:2">Edinete Costa traz para a clínica uma trajetória construída perto das pessoas: anos dedicados à psicologia organizacional e à gestão de pessoas, cuidando de clima, cultura e desenvolvimento de equipes. Agora, essa escuta se volta também para o atendimento clínico individual, de casais e de adolescentes.</p>
-
-          <ol class="marcos">
-            <li class="marco animate-on-scroll" style="--i:0">
-              <span class="marco__no" aria-hidden="true"></span>
-              <p><strong>Psicologia clínica</strong> com Terapia Cognitivo-Comportamental e Terapia do Esquema.</p>
-            </li>
-            <li class="marco animate-on-scroll" style="--i:1">
-              <span class="marco__no" aria-hidden="true"></span>
-              <p><strong>Psicologia organizacional</strong> em grupo empresarial com unidades em diferentes cidades, atuando em clima, cultura e gestão de pessoas.</p>
-            </li>
-            <li class="marco animate-on-scroll" style="--i:2">
-              <span class="marco__no" aria-hidden="true"></span>
-              <p><strong>Prática acompanhada</strong> por supervisão clínica e grupo de estudo de casos.</p>
-            </li>
-            <li class="marco animate-on-scroll" style="--i:3">
-              <span class="marco__no marco__no--terra" aria-hidden="true"></span>
-              <p><strong>Alinhar</strong>, um centro de saúde psicológica e organizacional em Arcoverde.</p>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <div class="no" aria-hidden="true"><span></span></div>
-
-    <!-- PARA QUEM + DIFERENCIAIS (accordion) -->
-    <section class="secao cuidado" id="cuidado" aria-labelledby="cuidado-titulo">
-      <div class="wrap cuidado__grid">
-        <div class="cuidado__publico">
-          <div class="cabecalho-secao animate-on-scroll">
-            <p class="eyebrow">Para quem é</p>
-            <h2 class="titulo-secao" id="cuidado-titulo">Cada fase da vida pede um tipo de escuta.</h2>
-          </div>
-          <ul class="publico">
-            <li class="publico__item animate-on-scroll" style="--i:0">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg>
-              <div><h3>Adultos</h3><p>Para atravessar momentos difíceis, compreender padrões e cuidar da saúde emocional no dia a dia.</p></div>
-            </li>
-            <li class="publico__item animate-on-scroll" style="--i:1">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M7 21v-2.5A5 5 0 0 1 12 13.5a5 5 0 0 1 5 5V21"/><path d="M4 11.5l1.5-1M20 11.5l-1.5-1"/></svg>
-              <div><h3>Adolescentes</h3><p>Um espaço próprio para falar de emoções, escola, amizades e escolhas, com a participação dos responsáveis no início do processo.</p></div>
-            </li>
-            <li class="publico__item animate-on-scroll" style="--i:2">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="8" r="3"/><circle cx="15.5" cy="8" r="3"/><path d="M3 20a5.5 5.5 0 0 1 9-4.2A5.5 5.5 0 0 1 21 20"/></svg>
-              <div><h3>Casais</h3><p>Para melhorar a comunicação, compreender os conflitos e decidir, juntos, os próximos passos da relação.</p></div>
-            </li>
-          </ul>
-        </div>
-
-        <div class="cuidado__diferenciais">
-          <p class="eyebrow animate-on-scroll">O que você encontra aqui</p>
-          <div class="acordeao" id="diferenciais">
-            <div class="acordeao__item animate-on-scroll" style="--i:0">
-              <button class="acordeao__botao" type="button" aria-expanded="true" aria-controls="dif-1" id="dif-1-b">
-                <span class="acordeao__num">01</span>Um espaço pensado para o seu conforto
-                <span class="acordeao__icone" aria-hidden="true"></span>
-              </button>
-              <div class="acordeao__painel" id="dif-1" role="region" aria-labelledby="dif-1-b">
-                <p>Do ambiente ao tempo de cada sessão, tudo é pensado para que você se sinta à vontade para falar. Um lugar seguro, sem pressa e sem julgamentos.</p>
-              </div>
-            </div>
-            <div class="acordeao__item animate-on-scroll" style="--i:1">
-              <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="dif-2" id="dif-2-b">
-                <span class="acordeao__num">02</span>Cuidado baseado em evidências
-                <span class="acordeao__icone" aria-hidden="true"></span>
-              </button>
-              <div class="acordeao__painel" id="dif-2" role="region" aria-labelledby="dif-2-b" hidden>
-                <p>A TCC e a Terapia do Esquema são abordagens estudadas e validadas pela pesquisa em psicologia. O método dá direção ao processo, sem tirar a singularidade de cada história.</p>
-              </div>
-            </div>
-            <div class="acordeao__item animate-on-scroll" style="--i:2">
-              <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="dif-3" id="dif-3-b">
-                <span class="acordeao__num">03</span>Ética e sigilo em primeiro lugar
-                <span class="acordeao__icone" aria-hidden="true"></span>
-              </button>
-              <div class="acordeao__painel" id="dif-3" role="region" aria-labelledby="dif-3-b" hidden>
-                <p>O que é dito em sessão fica entre você e a psicóloga, conforme o Código de Ética Profissional do Psicólogo. No online, as sessões acontecem por plataforma segura e em ambiente reservado.</p>
-              </div>
-            </div>
-            <div class="acordeao__item animate-on-scroll" style="--i:3">
-              <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="dif-4" id="dif-4-b">
-                <span class="acordeao__num">04</span>No seu ritmo
-                <span class="acordeao__icone" aria-hidden="true"></span>
-              </button>
-              <div class="acordeao__painel" id="dif-4" role="region" aria-labelledby="dif-4-b" hidden>
-                <p>Cada pessoa chega com uma história e um tempo. O atendimento é individualizado: os objetivos e a forma de caminhar são construídos com você, não impostos.</p>
-              </div>
-            </div>
-            <div class="acordeao__item animate-on-scroll" style="--i:4">
-              <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="dif-5" id="dif-5-b">
-                <span class="acordeao__num">05</span>Horários pensados para a sua rotina
-                <span class="acordeao__icone" aria-hidden="true"></span>
-              </button>
-              <div class="acordeao__painel" id="dif-5" role="region" aria-labelledby="dif-5-b" hidden>
-                <p>A agenda começa aos sábados pela manhã, um horário que costuma caber em quem trabalha durante a semana. Novas opções serão abertas aos poucos, online e presencialmente.</p>
-              </div>
-            </div>
-            <div class="acordeao__item animate-on-scroll" style="--i:5">
-              <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="dif-6" id="dif-6-b">
-                <span class="acordeao__num">06</span>Estudo e supervisão contínuos
-                <span class="acordeao__icone" aria-hidden="true"></span>
-              </button>
-              <div class="acordeao__painel" id="dif-6" role="region" aria-labelledby="dif-6-b" hidden>
-                <p>A prática clínica é acompanhada por supervisão e por um grupo de estudo de casos. Um cuidado com a qualidade do atendimento que não aparece na sessão, mas faz diferença nela.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EMPRESAS: seção-âncora escura -->
-    <section class="secao empresas tema-escuro" id="empresas" aria-labelledby="empresas-titulo">
-      <div class="empresas__fundo" aria-hidden="true">
-        <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
-          <g fill="none" stroke="#9DB4A6" stroke-opacity=".16" stroke-width="1" vector-effect="non-scaling-stroke">
-            <path d="M0 120 H1200"/><path d="M0 200 H1200"/><path d="M0 280 H1200"/><path d="M0 360 H1200"/><path d="M0 440 H1200"/><path d="M0 520 H1200"/>
-          </g>
-          <path d="M0 360 H1200" stroke="#9DB4A6" stroke-opacity=".35" stroke-width="1.5" fill="none" vector-effect="non-scaling-stroke"/>
-        </svg>
-        <div class="empresas__glow decor-drift"></div>
-      </div>
-      <div class="wrap empresas__grid">
-        <div class="empresas__intro">
-          <div class="cabecalho-secao animate-on-scroll">
-            <p class="eyebrow">Para empresas</p>
-            <h2 class="titulo-secao" id="empresas-titulo">Saúde psicológica também se cuida no trabalho.</h2>
-          </div>
-          <p class="animate-on-scroll" style="--i:1">Com a atualização da NR-01, os riscos psicossociais passaram a fazer parte do gerenciamento de riscos ocupacionais das empresas. Mais do que uma exigência, é uma oportunidade de olhar para quem faz a empresa acontecer.</p>
-          <p class="animate-on-scroll" style="--i:2">A frente organizacional da Alinhar une a escuta clínica à experiência prática em gestão de pessoas em operações com várias unidades.</p>
-          <a class="btn btn-claro animate-on-scroll" style="--i:3" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20conversar%20sobre%20psicologia%20organizacional%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Conversar sobre a minha empresa</a>
-        </div>
-        <ol class="frentes">
-          <li class="frente animate-on-scroll" style="--i:0">
-            <span class="frente__no" aria-hidden="true"></span>
-            <h3>Riscos psicossociais e NR-01</h3>
-            <p>Apoio na identificação dos fatores de risco psicossocial e na construção de um plano de ação possível para a realidade da empresa.</p>
-          </li>
-          <li class="frente animate-on-scroll" style="--i:1">
-            <span class="frente__no" aria-hidden="true"></span>
-            <h3>Clima organizacional</h3>
-            <p>Escuta estruturada das equipes, leitura dos resultados e devolutivas que viram decisões concretas.</p>
-          </li>
-          <li class="frente animate-on-scroll" style="--i:2">
-            <span class="frente__no" aria-hidden="true"></span>
-            <h3>Cultura e padronização entre unidades</h3>
-            <p>Para que cada unidade transmita a mesma experiência e os mesmos valores, do atendimento ao jeito de trabalhar.</p>
-          </li>
-          <li class="frente animate-on-scroll" style="--i:3">
-            <span class="frente__no" aria-hidden="true"></span>
-            <h3>Gestão de pessoas e lideranças</h3>
-            <p>Desenvolvimento de equipes e de lideranças preparadas para cuidar de pessoas, delegar e sustentar o dia a dia.</p>
-          </li>
+        <ol>
+          <li><div class="reveal lista-fixa__item"><span class="lista-fixa__n" aria-hidden="true">01</span><div><h3>A preocupação que não desliga.</h3><p>O corpo tenso, a cabeça adiantada, o medo do que ainda nem aconteceu.</p></div></div></li>
+          <li><div class="reveal lista-fixa__item"><span class="lista-fixa__n" aria-hidden="true">02</span><div><h3>O desânimo que não passa.</h3><p>O que antes dava prazer perdeu a graça, e tarefas simples passaram a custar muito.</p></div></div></li>
+          <li><div class="reveal lista-fixa__item"><span class="lista-fixa__n" aria-hidden="true">03</span><div><h3>A saudade de quem se foi.</h3><p>A vida ao redor continua, e você ainda procura um lugar para essa ausência.</p></div></div></li>
+          <li><div class="reveal lista-fixa__item"><span class="lista-fixa__n" aria-hidden="true">04</span><div><h3>A relação difícil com a comida e o corpo.</h3><p>Culpa, cobrança e hábitos que parecem decidir por você.</p></div></div></li>
+          <li><div class="reveal lista-fixa__item"><span class="lista-fixa__n" aria-hidden="true">05</span><div><h3>Os padrões que se repetem.</h3><p>Mudam as pessoas e os lugares, e a história acaba parecida.</p></div></div></li>
+          <li><div class="reveal lista-fixa__item"><span class="lista-fixa__n" aria-hidden="true">06</span><div><h3>A distância entre duas pessoas.</h3><p>As mesmas brigas, os mesmos silêncios e a dificuldade de conversar.</p></div></div></li>
         </ol>
       </div>
     </section>
 
-    <!-- A CLÍNICA ESTÁ NASCENDO: timeline honesta -->
-    <section class="secao nascendo" id="clinica" aria-labelledby="nascendo-titulo">
-      <div class="wrap nascendo__grid">
-        <div class="nascendo__desenho animate-on-scroll" aria-hidden="true">
-          <svg viewBox="0 0 320 300" class="porta">
-            <path class="porta__traco" d="M40 270 H280"/>
-            <path class="porta__traco" d="M90 270 V120 A70 70 0 0 1 230 120 V270"/>
-            <path class="porta__traco porta__traco--fino" d="M112 270 V128 A48 48 0 0 1 208 128 V270"/>
-            <path class="porta__traco porta__traco--terra" d="M60 250 H260"/>
-            <circle class="porta__ponto" cx="160" cy="250" r="5"/>
-          </svg>
-        </div>
-        <div class="nascendo__texto">
-          <div class="cabecalho-secao animate-on-scroll">
-            <p class="eyebrow">A clínica está nascendo</p>
-            <h2 class="titulo-secao" id="nascendo-titulo">Um espaço em Arcoverde sendo preparado com calma, para receber você.</h2>
-          </div>
-          <ol class="linha-tempo" id="linhaTempo">
-            <li class="linha-tempo__item is-agora animate-on-scroll" style="--i:0">
-              <span class="linha-tempo__no" aria-hidden="true"></span>
-              <p class="linha-tempo__quando">Agora</p>
-              <p>Atendimento online aos sábados pela manhã, com agenda inicial e poucas vagas.</p>
-            </li>
-            <li class="linha-tempo__item animate-on-scroll" style="--i:1">
-              <span class="linha-tempo__no" aria-hidden="true"></span>
-              <p class="linha-tempo__quando">A seguir</p>
-              <p>Ampliação dos horários de atendimento online ao longo da semana.</p>
-            </li>
-            <li class="linha-tempo__item animate-on-scroll" style="--i:2">
-              <span class="linha-tempo__no" aria-hidden="true"></span>
-              <p class="linha-tempo__quando">Em Arcoverde</p>
-              <p>Abertura do espaço presencial na Rua Luís Alves de Carvalho, 175, bairro São Miguel, hoje em fase final de preparação.</p>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA intermediária -->
-    <section class="cta-meio" aria-labelledby="cta-titulo">
-      <div class="cta-meio__fios" aria-hidden="true">
-        <span></span><span></span><span class="terra"></span><span></span><span></span>
-      </div>
-      <div class="wrap cta-meio__conteudo animate-on-scroll">
-        <h2 id="cta-titulo">O primeiro passo pode ser só uma conversa.</h2>
-        <p>Chame no WhatsApp, conte um pouco do que você procura e tire suas dúvidas sobre a terapia com calma.</p>
-        <a class="btn btn-primario btn-grande" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar com a Alinhar</a>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="secao duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
-      <div class="wrap duvidas__grid">
-        <div class="cabecalho-secao duvidas__cab animate-on-scroll">
-          <p class="eyebrow">Dúvidas frequentes</p>
-          <h2 class="titulo-secao" id="duvidas-titulo">Antes de começar, é natural ter perguntas.</h2>
-          <p class="intro-secao">Se a sua não estiver aqui, mande uma mensagem. A resposta vem com o mesmo cuidado.</p>
-        </div>
-        <div class="acordeao acordeao--faq">
-          <div class="acordeao__item animate-on-scroll" style="--i:0">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-b">Como funciona a terapia online?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-1" role="region" aria-labelledby="faq-1-b" hidden><p>As sessões acontecem por videochamada, com o mesmo cuidado e o mesmo sigilo do atendimento presencial. Basta uma conexão estável e um lugar reservado, onde você possa falar à vontade.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:1">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-b">Quando começa o atendimento presencial em Arcoverde?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-2" role="region" aria-labelledby="faq-2-b" hidden><p>O espaço da Alinhar, no bairro São Miguel, está em fase final de preparação. Enquanto isso, os atendimentos acontecem online. A abertura do presencial será avisada aqui no site e pelo WhatsApp.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:2">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-b">Quais horários estão disponíveis?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-3" role="region" aria-labelledby="faq-3-b" hidden><p>Neste início, a agenda está aberta aos sábados pela manhã, com poucas vagas. Novos horários serão abertos ao longo dos próximos meses.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:3">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-b">Vocês atendem adolescentes?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-4" role="region" aria-labelledby="faq-4-b" hidden><p>Sim. No atendimento de adolescentes, os responsáveis participam do início do processo e autorizam o acompanhamento. O conteúdo das sessões é protegido pelo sigilo profissional, dentro dos limites previstos no Código de Ética.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:4">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-b">Como funciona a terapia de casal?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-5" role="region" aria-labelledby="faq-5-b" hidden><p>As sessões acontecem com as duas pessoas, com espaço para que cada uma seja ouvida. O trabalho busca compreender os padrões da relação e construir formas mais saudáveis de comunicação e de lidar com os conflitos.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:5">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-b">Quanto tempo dura a terapia?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-6" role="region" aria-labelledby="faq-6-b" hidden><p>Depende dos objetivos e do ritmo de cada pessoa. Na TCC, as metas são definidas em conjunto e revistas ao longo do processo, e a frequência das sessões é combinada desde o início.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:6">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-7-b">Qual é o valor da sessão?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-7" role="region" aria-labelledby="faq-7-b" hidden><p>Os valores são informados diretamente no primeiro contato, pelo WhatsApp.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:7">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-8" id="faq-8-b">O que eu falo na terapia fica em sigilo?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-8" role="region" aria-labelledby="faq-8-b" hidden><p>Sim. O sigilo é um dever ético da psicóloga, previsto no Código de Ética Profissional do Psicólogo. As únicas exceções são as situações de risco descritas no próprio Código.</p></div>
-          </div>
-          <div class="acordeao__item animate-on-scroll" style="--i:8">
-            <button class="acordeao__botao" type="button" aria-expanded="false" aria-controls="faq-9" id="faq-9-b">A Alinhar atende empresas?<span class="acordeao__icone" aria-hidden="true"></span></button>
-            <div class="acordeao__painel" id="faq-9" role="region" aria-labelledby="faq-9-b" hidden><p>Sim. A frente organizacional apoia empresas na gestão de riscos psicossociais prevista na NR-01, no clima, na cultura e na gestão de pessoas. O primeiro passo é uma conversa para entender a realidade da empresa.</p></div>
+    <section class="z virada">
+      <div class="wrap virada__in">
+        <h2 class="title-lg" data-revela-texto>Pensar, sentir e agir. Quando um se move, os outros acompanham.</h2>
+        <div class="virada__linhas"><canvas class="tres-linhas" aria-hidden="true"></canvas></div>
+        <ul class="virada__partes">
+          <li class="reveal" style="--d:0.0s"><h3 class="title-md" style="--c:var(--petroleo)">Pensar</h3><p>As interpretações que chegam antes de você perceber. Muitas parecem fatos.</p></li>
+          <li class="reveal" style="--d:0.1s"><h3 class="title-md" style="--c:var(--salvia-escura)">Sentir</h3><p>As emoções que elas despertam e o modo como o corpo responde.</p></li>
+          <li class="reveal" style="--d:0.2s"><h3 class="title-md" style="--c:var(--terracota)">Agir</h3><p>O que você faz, evita ou repete a partir daí, e que alimenta o ciclo.</p></li>
+        </ul>
+        <div class="virada__fim">
+          <div class="reveal">
+            <p>É por aí que começamos. Com a Terapia Cognitivo-Comportamental e a Terapia do Esquema, olhamos junto com você para o que se repete e de onde vem. Depois, você experimenta outras formas de responder, dentro e fora da sessão.</p>
+            <a class="arrow-link" href="/terapia/">Entender a terapia <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- BLOG: chamada (miolo trocável pelo motor central) -->
-    <section id="blog" class="secao secao-blog" aria-labelledby="blog-titulo">
-      <div class="wrap">
-        <div class="cabecalho-secao centro animate-on-scroll">
-          <p class="eyebrow">Blog</p>
-          <h2 class="titulo-secao" id="blog-titulo">Artigos e Conteúdos</h2>
-          <p class="intro-secao">Conteúdo para quem busca informação de qualidade sobre saúde emocional, relações e bem-estar no trabalho.</p>
+    <section class="bg-superficie">
+      <div class="wrap scene axis-safe z quem">
+        <div class="reveal"><img class="retrato" src="/images/edinete.jpg" width="640" height="700" alt="Ilustração de Edinete Costa sorrindo em um consultório" loading="lazy" decoding="async"></div>
+        <div class="reveal" style="--d:.12s">
+          <p class="quem__rotulo">Quem caminha com você</p>
+          <h2 class="title-lg">Edinete Costa</h2>
+          <p class="quem__cargo">Psicóloga e fundadora da Alinhar · CRP 29521</p>
+          <div class="quem__texto">
+            <p>Edinete passou anos cuidando de pessoas dentro de empresas: do clima entre as equipes, da cultura e do desenvolvimento de cada uma. Era um trabalho de escuta, feito no meio da rotina e da pressão de todo dia.</p>
+            <p>Na Alinhar, essa escuta encontra a clínica. Edinete atende adultos, adolescentes e casais com abordagens de base científica, em conversas sem pressa e sem julgamento, para que falar do que dói se torne possível.</p>
+          </div>
+          <a class="arrow-link" href="/edinete/">Conhecer a história de Edinete <span aria-hidden="true">→</span></a>
         </div>
-        <!-- BLOG-CHAMADA:INICIO -->
-        <div class="blog-grade">
-          <a class="blog-card animate-on-scroll" style="--i:0" href="/blog/">
-            <span class="blog-card__capa" aria-hidden="true"><span class="blog-card__fios"></span></span>
-            <span class="blog-card__corpo"><span class="blog-card__selo">Em breve</span><span class="blog-card__texto">Novos conteúdos em preparação</span></span>
-          </a>
-          <a class="blog-card animate-on-scroll" style="--i:1" href="/blog/">
-            <span class="blog-card__capa blog-card__capa--salvia" aria-hidden="true"><span class="blog-card__fios"></span></span>
-            <span class="blog-card__corpo"><span class="blog-card__selo">Em breve</span><span class="blog-card__texto">Novos conteúdos em preparação</span></span>
-          </a>
-          <a class="blog-card animate-on-scroll" style="--i:2" href="/blog/">
-            <span class="blog-card__capa blog-card__capa--terra" aria-hidden="true"><span class="blog-card__fios"></span></span>
-            <span class="blog-card__corpo"><span class="blog-card__selo">Em breve</span><span class="blog-card__texto">Novos conteúdos em preparação</span></span>
-          </a>
-        </div>
-        <!-- BLOG-CHAMADA:FIM -->
-        <div class="secao-blog__acao"><a class="btn btn-linha" href="/blog/">Ver todos os artigos</a></div>
       </div>
     </section>
 
-    <!-- CONTATO -->
-    <section class="secao contato" id="contato" aria-labelledby="contato-titulo">
-      <div class="wrap contato__grid">
-        <div class="contato__info">
-          <div class="cabecalho-secao animate-on-scroll">
-            <p class="eyebrow">Contato</p>
-            <h2 class="titulo-secao" id="contato-titulo">Vamos conversar?</h2>
-            <p class="intro-secao">Preencha o formulário e sua mensagem chega pronta no WhatsApp da Alinhar. Se preferir, use um dos canais abaixo.</p>
-          </div>
-          <ul class="contatos contatos--bloco animate-on-scroll" style="--i:1">
-            <li><a href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" aria-label="WhatsApp">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-              <span>(87) 99125-3626</span></a></li>
-            <li><a href="mailto:edinete@uol.com.br" aria-label="E-mail">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              <span>edinete@uol.com.br</span></a></li>
-            <li><a href="https://www.instagram.com/edinete_pedromagela/" target="_blank" rel="noopener" aria-label="Instagram">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
-              <span>@edinete_pedromagela</span></a></li>
-            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Lu%C3%ADs+Alves+de+Carvalho%2C+175%2C+S%C3%A3o+Miguel%2C+Arcoverde+PE" target="_blank" rel="noopener" aria-label="Endereço no mapa">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              <span>Rua Luís Alves de Carvalho, 175, São Miguel, Arcoverde/PE<small>Espaço presencial em fase final de preparação</small></span></a></li>
-          </ul>
+    <section class="wrap scene axis-safe z blog-home" id="blog">
+      <div class="blog-home__topo">
+        <div>
+          <p class="quem__rotulo">Blog</p>
+          <h2 class="title-lg" style="margin-top:1rem">Artigos e conteúdos</h2>
         </div>
-
-        <form class="formulario animate-on-scroll" style="--i:1" id="formContato" novalidate>
-          <div class="campo">
-            <label for="nome">Nome</label>
-            <input id="nome" name="nome" type="text" autocomplete="name" required>
-            <span class="campo__erro" aria-live="polite"></span>
-          </div>
-          <div class="campo">
-            <label for="email">E-mail</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-            <span class="campo__erro" aria-live="polite"></span>
-          </div>
-          <div class="campo">
-            <label for="celular">Celular com DDD</label>
-            <input id="celular" name="celular" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(87) 90000-0000" required>
-            <span class="campo__erro" aria-live="polite"></span>
-          </div>
-          <div class="campo">
-            <label for="mensagem">Mensagem</label>
-            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte, se quiser, o que você procura." required></textarea>
-            <span class="campo__erro" aria-live="polite"></span>
-          </div>
-          <div class="campo campo--check">
-            <input id="lgpd" name="lgpd" type="checkbox" required>
-            <label for="lgpd">Concordo com o uso destes dados apenas para retorno do contato, conforme a <a href="politica-de-privacidade.html">Política de Privacidade</a>.</label>
-            <span class="campo__erro" aria-live="polite"></span>
-          </div>
-          <button class="btn btn-primario btn-largo" type="submit" id="formBotao">Enviar pelo WhatsApp</button>
-          <p class="formulario__nota">Os dados não ficam armazenados no site: a mensagem é aberta no seu WhatsApp para você enviar.</p>
-        </form>
+        <a class="arrow-link" href="/blog/">Ver todos os artigos <span aria-hidden="true">→</span></a>
       </div>
+      <!-- BLOG-CHAMADA:INICIO -->
+      <p class="blog-home__vazio">Os artigos estão no <a href="/blog/">blog da Alinhar</a>.</p>
+      <!-- BLOG-CHAMADA:FIM -->
+    </section>
+
+    <section class="wrap scene z fecho">
+      <h2 class="title-lg" data-revela-texto>O primeiro passo pode ser só uma conversa.</h2>
+      <p class="lead suave">Escreva do seu jeito, mesmo sem saber por onde começar. Nós tiramos suas dúvidas, explicamos como funciona o atendimento, e você decide com calma se quer seguir.</p>
+      <a class="button" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">Conversar com a Alinhar<span class="sr-only"> pelo WhatsApp (abre em nova aba)</span></a>
     </section>
   </main>
 
-  <footer class="rodape tema-escuro">
-    <div class="wrap rodape__grid">
+  <footer class="rodape">
+    <div class="wrap z rodape__grid">
       <div class="rodape__marca">
-        <a class="marca marca--clara" href="#topo" aria-label="Alinhar, voltar ao início">
-          <span class="marca__nome">al<span class="marca__i">ı<span class="marca__ponto"></span></span>nhar</span>
-          <span class="marca__sub">saúde psicológica e organizacional</span>
-        </a>
-        <p>Centro de saúde psicológica e organizacional em Arcoverde/PE. Psicoterapia para adultos, adolescentes e casais, online e, em breve, presencial, e psicologia organizacional para empresas.</p>
-        <p class="rodape__rt">Psicóloga responsável: Edinete Costa · CRP 29521</p>
+        <span class="sr-only">Alinhar, saúde psicológica</span><span class="wm" aria-hidden="true"><span class="wm-letter wm-l" style="--d:2">a</span><span class="wm-letter wm-l" style="--d:1">l</span><span class="wm-i"><span class="wm-stem">ı</span><span class="wm-dot"></span></span><span class="wm-letter wm-r" style="--d:1">n</span><span class="wm-letter wm-r" style="--d:2">h</span><span class="wm-letter wm-r" style="--d:3">a</span><span class="wm-letter wm-r" style="--d:4">r</span></span>
+        <p>Saúde psicológica em Arcoverde/PE</p>
+        <p>Psicóloga responsável: Edinete Costa · CRP 29521</p>
       </div>
-      <nav class="rodape__nav" aria-label="Menu do rodapé">
-        <p class="rodape__titulo">Navegação</p>
-        <ul>
-          <li><a href="#topo">Início</a></li>
-          <li><a href="#abordagem">Abordagem</a></li>
-          <li><a href="#como-funciona">Como funciona</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#empresas">Empresas</a></li>
-          <li><a href="/blog/">Blog</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
+      <nav class="rodape__col" aria-label="Rodapé">
+        <a href="/terapia/">Terapia</a>
+        <a href="/edinete/">Edinete</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contato/">Contato</a>
       </nav>
-      <div class="rodape__contato">
-        <p class="rodape__titulo">Contato</p>
-        <ul class="contatos contatos--coluna">
-          <li><a href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-            <span>(87) 99125-3626</span></a></li>
-          <li><a href="mailto:edinete@uol.com.br" aria-label="E-mail">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <span>edinete@uol.com.br</span></a></li>
-          <li><a href="https://www.instagram.com/edinete_pedromagela/" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
-            <span>@edinete_pedromagela</span></a></li>
-        </ul>
-        <p class="rodape__endereco">Rua Luís Alves de Carvalho, 175<br>São Miguel, Arcoverde/PE · 56509-620</p>
+      <div class="rodape__col">
+        <a href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">(87) 99125-3626</a>
+        <a href="mailto:edinete@uol.com.br">edinete@uol.com.br</a>
+        <a href="https://www.instagram.com/edinete_pedromagela/" target="_blank" rel="noopener noreferrer">@edinete_pedromagela</a>
       </div>
     </div>
-    <div class="wrap rodape__base">
-      <p>&copy; <span id="footer-year">2026</span> Alinhar · Centro de Saúde Psicológica e Organizacional Ltda. <a href="politica-de-privacidade.html">Política de Privacidade</a></p>
-      <p>Desenvolvido por <a href="https://digitalbloom.com.br/" target="_blank" rel="noopener">Digital Bloom</a></p>
+    <div class="wrap z rodape__base">
+      <p>© <span id="ano">2026</span> Alinhar · Centro de Saúde Psicológica e Organizacional Ltda</p>
+      <div class="rodape__links">
+        <a href="/politica-de-privacidade.html">Política de privacidade</a>
+        <a href="https://digitalbloom.com.br/" target="_blank" rel="noopener">Desenvolvido por Digital Bloom</a>
+      </div>
     </div>
   </footer>
 
-  <a class="whatsapp-float" href="https://wa.me/5587991253626?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alinhar%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-  </a>
-
-  <script src="js/script.js"></script>
+  <script src="/js/lenis.min.js"></script>
+  <script src="/js/script.js"></script>
   <script data-dbb-live-blog>fetch("/blog/chamada.html").then(r=>{if(!r.ok)throw Error(r.status);return r.text()}).then(html=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_COMMENT);let start,end;while(w.nextNode()){if(w.currentNode.data.includes("BLOG-CHAMADA:INICIO"))start=w.currentNode;if(w.currentNode.data.includes("BLOG-CHAMADA:FIM")){end=w.currentNode;break}}if(start&&end){const range=document.createRange();range.setStartAfter(start);range.setEndBefore(end);range.deleteContents();range.insertNode(range.createContextualFragment(html))}}).catch(()=>{});</script>
 </body>
 </html>
