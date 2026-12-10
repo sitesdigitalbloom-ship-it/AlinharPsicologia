@@ -1,7 +1,7 @@
 {
   "cliente": {
     "id": "alinhar-saude-psicologica",
-    "nome": "Alinhar · Centro de Saúde Psicológica e Organizacional",
+    "nome": "Alinhar",
     "nicho": "Psicologia",
     "conselho_id": "CRP",
     "whatsapp": "5587991253626",
@@ -24,7 +24,12 @@
     "sans_gf": "Hanken+Grotesk:wght@400;500",
     "radius": "16px",
     "shadow": "none",
+    "logo_full": "/images/logo-alinhar.png",
     "logo_icone": "/images/apple-touch-icon.png",
+    "cor_superficie": "#FBF8F2",
+    "cor_acento": "#94492A",
+    "cor_acento_claro": "#DCE5DE",
+    "autor_padrao": "Alinhar",
     "favicon": "/images/favicon.png",
     "cta_rotulo": "Conversar com a Alinhar"
   },

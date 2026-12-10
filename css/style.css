@@ -313,3 +313,6 @@ main { outline: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal, .rt-w { opacity: 1 !important; transform: none !important; }
 }
+
+/* Blog fora da home (10/12/2026): seção oculta, menu mantém o link */
+.blog-home[hidden] { display: none !important; }
