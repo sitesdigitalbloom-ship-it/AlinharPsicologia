@@ -4,11 +4,11 @@
 
 ## Site
 
-- [Início](https://centrosaudepsicologicaorganizaciona.vercel.app/): o que pode tirar alguém do eixo, como a terapia começa e quem atende.
-- [Terapia](https://centrosaudepsicologicaorganizaciona.vercel.app/terapia/): temas que podem ser trabalhados, as duas abordagens, para quem é e as etapas do acompanhamento.
-- [Edinete](https://centrosaudepsicologicaorganizaciona.vercel.app/edinete/): a trajetória da psicóloga Edinete Costa, da empresa à clínica, e os princípios de cada sessão.
-- [Contato](https://centrosaudepsicologicaorganizaciona.vercel.app/contato/): WhatsApp, e-mail, Instagram, exemplos de primeira mensagem e perguntas frequentes.
-- [Política de privacidade](https://centrosaudepsicologicaorganizaciona.vercel.app/politica-de-privacidade.html)
+- [Início](https://www.alinharpsicologia.com/): o que pode tirar alguém do eixo, como a terapia começa e quem atende.
+- [Terapia](https://www.alinharpsicologia.com/terapia/): temas que podem ser trabalhados, as duas abordagens, para quem é e as etapas do acompanhamento.
+- [Edinete](https://www.alinharpsicologia.com/edinete/): a trajetória da psicóloga Edinete Costa, da empresa à clínica, e os princípios de cada sessão.
+- [Contato](https://www.alinharpsicologia.com/contato/): WhatsApp, e-mail, Instagram, exemplos de primeira mensagem e perguntas frequentes.
+- [Política de privacidade](https://www.alinharpsicologia.com/politica-de-privacidade.html)
 
 ## Temas
 
@@ -31,9 +31,9 @@
 
 ## Blog
 
-- [Artigos](https://centrosaudepsicologicaorganizaciona.vercel.app/blog/): conteúdos sobre saúde emocional e relações.
-- Lista de artigos em JSON: https://centrosaudepsicologicaorganizaciona.vercel.app/blog/feed.json
-- Sitemap: https://centrosaudepsicologicaorganizaciona.vercel.app/sitemap.xml
+- [Artigos](https://www.alinharpsicologia.com/blog/): conteúdos sobre saúde emocional e relações.
+- Lista de artigos em JSON: https://www.alinharpsicologia.com/blog/feed.json
+- Sitemap: https://www.alinharpsicologia.com/sitemap.xml
 
 ## Contato
 

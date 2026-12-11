@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://centrosaudepsicologicaorganizaciona.vercel.app/sitemap.xml
+Sitemap: https://www.alinharpsicologia.com/sitemap.xml
